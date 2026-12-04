@@ -1,0 +1,16 @@
+# Vaak Setu – Offline Language Translator
+# Department: CSE – Data Science (3-1 CSD)
+#
+# NOTE: This project is built using Python's standard library modules!
+# No external pip packages or internet access are required to run the project.
+#
+# Minimum Recommended Python Version:
+# Python 3.8 or higher (Python 3.10 / 3.11 / 3.12 / 3.13 / 3.14 recommended)
+#
+# Standard Library Modules Utilized:
+# - tkinter (GUI framework)
+# - sqlite3 (Embedded database engine)
+# - json (Multilingual dataset parsing)
+# - re (Tokenization & regular expressions)
+# - unicodedata (Indic Unicode NFC normalization)
+# - os, sys (Path handling & system integration)
