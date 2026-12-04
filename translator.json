@@ -1,0 +1,425 @@
+{
+  "languages": {
+    "english": "English",
+    "telugu": "తెలుగు",
+    "hindi": "हिन्दी",
+    "tamil": "தமிழ்",
+    "kannada": "ಕನ್ನಡ"
+  },
+  "phrases": [
+    {
+      "english": "hello",
+      "telugu": "నమస్కారం",
+      "hindi": "नमस्ते",
+      "tamil": "வணக்கம்",
+      "kannada": "ನಮಸ್ಕಾರ"
+    },
+    {
+      "english": "good morning",
+      "telugu": "శుభోదయం",
+      "hindi": "शुभ प्रभात",
+      "tamil": "காலை வணக்கம்",
+      "kannada": "ಶುಭೋದಯ"
+    },
+    {
+      "english": "good afternoon",
+      "telugu": "శుభ మధ్యాహ్నం",
+      "hindi": "शुभ दोपहर",
+      "tamil": "மதிய வணக்கம்",
+      "kannada": "ಶುಭ ಮಧ್ಯಾಹ್ನ"
+    },
+    {
+      "english": "good evening",
+      "telugu": "శుభ సాయంత్రం",
+      "hindi": "शुभ संध्या",
+      "tamil": "மாலை வணக்கம்",
+      "kannada": "ಶುಭ ಸಂಜೆ"
+    },
+    {
+      "english": "good night",
+      "telugu": "శుభరాత్రి",
+      "hindi": "शुभ रात्रि",
+      "tamil": "இனிய இரவு",
+      "kannada": "ಶುಭ ರಾತ್ರಿ"
+    },
+    {
+      "english": "how are you",
+      "telugu": "మీరు ఎలా ఉన్నారు",
+      "hindi": "आप कैसे हैं",
+      "tamil": "நீங்கள் எப்படி இருக்கிறீர்கள்",
+      "kannada": "ನೀವು ಹೇಗಿದ್ದೀರಿ"
+    },
+    {
+      "english": "i am fine",
+      "telugu": "నేను బాగున్నాను",
+      "hindi": "मैं ठीक हूँ",
+      "tamil": "நான் நலமாக இருக்கிறேன்",
+      "kannada": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ"
+    },
+    {
+      "english": "what is your name",
+      "telugu": "మీ పేరు ఏమిటి",
+      "hindi": "आपका नाम क्या है",
+      "tamil": "உங்கள் பெயர் என்ன",
+      "kannada": "ನಿಮ್ಮ ಹೆಸರೇನು"
+    },
+    {
+      "english": "my name is",
+      "telugu": "నా పేరు",
+      "hindi": "मेरा नाम है",
+      "tamil": "என் பெயர்",
+      "kannada": "ನನ್ನ ಹೆಸರು"
+    },
+    {
+      "english": "nice to meet you",
+      "telugu": "మిమ్మల్ని కలవడం ఆనందంగా ఉంది",
+      "hindi": "आपसे मिलकर अच्छा लगा",
+      "tamil": "உங்களை சந்தித்ததில் மகிழ்ச்சி",
+      "kannada": "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿದ್ದು ಸಂತೋಷವಾಯಿತು"
+    },
+    {
+      "english": "thank you",
+      "telugu": "ధన్యవాదాలు",
+      "hindi": "धन्यवाद",
+      "tamil": "நன்றி",
+      "kannada": "ಧನ್ಯವಾದಗಳು"
+    },
+    {
+      "english": "thank you very much",
+      "telugu": "చాలా ధన్యవాదాలు",
+      "hindi": "बहुत बहुत धन्यवाद",
+      "tamil": "மிக்க நன்றி",
+      "kannada": "ತುಂಬಾ ಧನ್ಯವಾದಗಳು"
+    },
+    {
+      "english": "welcome",
+      "telugu": "స్వాగతం",
+      "hindi": "स्वागत है",
+      "tamil": "வரவேற்பு",
+      "kannada": "ಸ್ವಾಗತ"
+    },
+    {
+      "english": "you are welcome",
+      "telugu": "మీకు స్వాగతం",
+      "hindi": "आपका स्वागत है",
+      "tamil": "நல்வரவு",
+      "kannada": "ನಿಮಗೆ ಸ್ವಾಗತ"
+    },
+    {
+      "english": "please help me",
+      "telugu": "దయచేసి నాకు సహాయం చేయండి",
+      "hindi": "कृपया मेरी मदद करें",
+      "tamil": "தயவுசெய்து எனக்கு உதவுங்கள்",
+      "kannada": "ದಯವಿಟ್ಟು ನನಗೆ ಸಹಾಯ ಮಾಡಿ"
+    },
+    {
+      "english": "i need help",
+      "telugu": "నాకు సహాయం కావాలి",
+      "hindi": "मुझे मदद चाहिए",
+      "tamil": "எனக்கு உதவி தேவை",
+      "kannada": "ನನಗೆ ಸಹಾಯ ಬೇಕು"
+    },
+    {
+      "english": "where is the hospital",
+      "telugu": "ఆసుపత్రి ఎక్కడ ఉంది",
+      "hindi": "अस्पताल कहाँ है",
+      "tamil": "மருத்துவமனை எங்கே உள்ளது",
+      "kannada": "ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ"
+    },
+    {
+      "english": "where is the railway station",
+      "telugu": "రైల్వే స్టేషన్ ఎక్కడ ఉంది",
+      "hindi": "रेलवे स्टेशन कहाँ है",
+      "tamil": "ரயில் நிலையம் எங்கே உள்ளது",
+      "kannada": "ರೈಲ್ವೆ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ"
+    },
+    {
+      "english": "where is the bus stop",
+      "telugu": "బస్సు స్టాప్ ఎక్కడ ఉంది",
+      "hindi": "बस स्टॉप कहाँ है",
+      "tamil": "பேருந்து நிறுத்தம் எங்கே உள்ளது",
+      "kannada": "ಬಸ್ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ"
+    },
+    {
+      "english": "where is the bathroom",
+      "telugu": "స్నానాల గది ఎక్కడ ఉంది",
+      "hindi": "शौचालय कहाँ है",
+      "tamil": "கழிப்பறை எங்கே உள்ளது",
+      "kannada": "ಶೌಚಾಲಯ ಎಲ್ಲಿದೆ"
+    },
+    {
+      "english": "how much does this cost",
+      "telugu": "దీని ధర ఎంత",
+      "hindi": "इसकी कीमत क्या है",
+      "tamil": "இதன் விலை என்ன",
+      "kannada": "ಇದರ ಬೆಲೆ ಎಷ್ಟು"
+    },
+    {
+      "english": "how much",
+      "telugu": "ఎంత",
+      "hindi": "कितना",
+      "tamil": "எவ்வளவு",
+      "kannada": "ಎಷ್ಟು"
+    },
+    {
+      "english": "i do not know",
+      "telugu": "నాకు తెలియదు",
+      "hindi": "मुझे नहीं पता",
+      "tamil": "எனக்கு தெரியாது",
+      "kannada": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ"
+    },
+    {
+      "english": "i do not understand",
+      "telugu": "నాకు అర్థం కాలేదు",
+      "hindi": "मुझे समझ नहीं आया",
+      "tamil": "எனக்கு புரியவில்லை",
+      "kannada": "ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ"
+    },
+    {
+      "english": "do you speak english",
+      "telugu": "మీరు ఇంగ్లీష్ మాట్లాడగలరా",
+      "hindi": "क्या आप अंग्रेजी बोलते हैं",
+      "tamil": "நீங்கள் ஆங்கிலம் பேசுவீர்களா",
+      "kannada": "ನೀವು ಇಂಗ್ಲಿಷ್ ಮಾತನಾಡುತ್ತೀರಾ"
+    },
+    {
+      "english": "i want water",
+      "telugu": "నాకు నీరు కావాలి",
+      "hindi": "मुझे पानी चाहिए",
+      "tamil": "எனக்கு தண்ணீர் வேண்டும்",
+      "kannada": "ನನಗೆ ನೀರು ಬೇಕು"
+    },
+    {
+      "english": "i want food",
+      "telugu": "నాకు ఆహారం కావాలి",
+      "hindi": "मुझे खाना चाहिए",
+      "tamil": "எனக்கு உணவு வேண்டும்",
+      "kannada": "ನನಗೆ ಆಹಾರ ಬೇಕು"
+    },
+    {
+      "english": "call the doctor",
+      "telugu": "డాక్టర్ ను పిలవండి",
+      "hindi": "डॉक्टर को बुलाओ",
+      "tamil": "மருத்துவரை அழையுங்கள்",
+      "kannada": "ವೈದ್ಯರನ್ನು ಕರೆಯಿರಿ"
+    },
+    {
+      "english": "call the police",
+      "telugu": "పోలీసులను పిలవండి",
+      "hindi": "पुलिस को बुलाओ",
+      "tamil": "காவல்துறையை அழையுங்கள்",
+      "kannada": "ಪೊಲೀಸರನ್ನು ಕರೆಯಿರಿ"
+    },
+    {
+      "english": "excuse me",
+      "telugu": "క్షమించండి",
+      "hindi": "माफ कीजिए",
+      "tamil": "மன்னிக்கவும்",
+      "kannada": "ಕ್ಷಮಿಸಿ"
+    },
+    {
+      "english": "sorry",
+      "telugu": "క్షమించండి",
+      "hindi": "माफ कीजिए",
+      "tamil": "மன்னிக்கவும்",
+      "kannada": "ಕ್ಷಮಿಸಿ"
+    },
+    {
+      "english": "see you later",
+      "telugu": "మళ్ళీ కలుద్దాం",
+      "hindi": "फिर मिलेंगे",
+      "tamil": "மீண்டும் சந்திப்போம்",
+      "kannada": "ಮತ್ತೆ ಸಿಗೋಣ"
+    },
+    {
+      "english": "goodbye",
+      "telugu": "వీడ్కోలు",
+      "hindi": "अलविदा",
+      "tamil": "பிரியாவிடை",
+      "kannada": "ವಿದಾಯ"
+    },
+    {
+      "english": "what time is it",
+      "telugu": "సమయం ఎంత అయింది",
+      "hindi": "कितने बजे हैं",
+      "tamil": "மணி என்ன",
+      "kannada": "ಸಮಯ ಎಷ್ಟು"
+    },
+    {
+      "english": "have a nice day",
+      "telugu": "మంచి రోజు కావాలని కోరుకుంటున్నాను",
+      "hindi": "आपका दिन शुभ हो",
+      "tamil": "இனிய நாளாக அமையட்டும்",
+      "kannada": "ದಿನ ಶುಭವಾಗಿರಲಿ"
+    },
+    {
+      "english": "take care",
+      "telugu": "జాగ్రత్తగా ఉండండి",
+      "hindi": "अपना ख्याल रखें",
+      "tamil": "பார்த்துக்கொள்ளுங்கள்",
+      "kannada": "ಕಾಳಜಿ ವಹಿಸಿ"
+    },
+    {
+      "english": "i am hungry",
+      "telugu": "నాకు ఆకలిగా ఉంది",
+      "hindi": "मुझे भूख लगी है",
+      "tamil": "எனக்கு பசிக்கிறது",
+      "kannada": "ನನಗೆ ಹಸಿವಾಗಿದೆ"
+    },
+    {
+      "english": "i am thirsty",
+      "telugu": "నాకు దాహంగా ఉంది",
+      "hindi": "मुझे प्यास लगी है",
+      "tamil": "எனக்கு தாகமாக இருக்கிறது",
+      "kannada": "ನನಗೆ ಬಾಯಾರಿಕೆಯಾಗಿದೆ"
+    },
+    {
+      "english": "where are you going",
+      "telugu": "మీరు ఎక్కడికి వెళ్తున్నారు",
+      "hindi": "आप कहाँ जा रहे हैं",
+      "tamil": "நீங்கள் எங்கே போகிறீர்கள்",
+      "kannada": "ನೀವು ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತಿದ್ದೀರಿ"
+    },
+    {
+      "english": "i am learning python",
+      "telugu": "నేను పైథాన్ నేర్చుకుంటున్నాను",
+      "hindi": "मैं पायथन सीख रहा हूँ",
+      "tamil": "நான் பைதான் கற்கிறேன்",
+      "kannada": "ನಾನು ಪೈಥಾನ್ ಕಲಿಯುತ್ತಿದ್ದೇನೆ"
+    }
+  ],
+  "vocabulary": [
+    { "english": "water", "telugu": "నీరు", "hindi": "पानी", "tamil": "தண்ணீர்", "kannada": "ನೀರು" },
+    { "english": "food", "telugu": "ఆహారం", "hindi": "खाना", "tamil": "உணவு", "kannada": "ಆಹಾರ" },
+    { "english": "rice", "telugu": "అన్నం", "hindi": "चावल", "tamil": "சாதம்", "kannada": "ಅನ್ನ" },
+    { "english": "bread", "telugu": "రొట్టె", "hindi": "रोटी", "tamil": "ரொட்டி", "kannada": "ರೊಟ್ಟಿ" },
+    { "english": "milk", "telugu": "పాలు", "hindi": "दूध", "tamil": "பால்", "kannada": "ಹಾಲು" },
+    { "english": "tea", "telugu": "టీ", "hindi": "चाय", "tamil": "தேநீர்", "kannada": "ಚಹಾ" },
+    { "english": "coffee", "telugu": "కాఫీ", "hindi": "कॉफ़ी", "tamil": "காபி", "kannada": "ಕಾಫಿ" },
+    { "english": "sugar", "telugu": "చక్కెర", "hindi": "चीनी", "tamil": "சர்க்கரை", "kannada": "ಸಕ್ಕರೆ" },
+    { "english": "salt", "telugu": "ఉప్పు", "hindi": "नमक", "tamil": "உப்பு", "kannada": "ಉಪ್ಪು" },
+    { "english": "fruit", "telugu": "పండు", "hindi": "फल", "tamil": "பழம்", "kannada": "ಹಣ್ಣು" },
+    { "english": "vegetables", "telugu": "కూరగాయలు", "hindi": "सब्जियां", "tamil": "காய்கறிகள்", "kannada": "ತರಕಾರಿಗಳು" },
+    { "english": "doctor", "telugu": "వైద్యుడు", "hindi": "डॉक्टर", "tamil": "மருத்துவர்", "kannada": "ವೈದ್ಯರು" },
+    { "english": "hospital", "telugu": "ఆసుపత్రి", "hindi": "अस्पताल", "tamil": "மருத்துவமனை", "kannada": "ಆಸ್ಪತ್ರೆ" },
+    { "english": "medicine", "telugu": "మందు", "hindi": "दवा", "tamil": "மருந்து", "kannada": "ಔಷಧಿ" },
+    { "english": "police", "telugu": "పోలీస్", "hindi": "पुलिस", "tamil": "காவல்துறை", "kannada": "ಪೊಲೀಸ್" },
+    { "english": "help", "telugu": "సహాయం", "hindi": "मदद", "tamil": "உதவி", "kannada": "ಸಹಾಯ" },
+    { "english": "emergency", "telugu": "అత్యవసరం", "hindi": "आपातकाल", "tamil": "அவசரம்", "kannada": "ತುರ್ತು" },
+    { "english": "danger", "telugu": "ప్రమాదం", "hindi": "खतरा", "tamil": "ஆபத்து", "kannada": "ಅಪಾಯ" },
+    { "english": "train", "telugu": "రైలు", "hindi": "रेलगाड़ी", "tamil": "ரயில்", "kannada": "ರೈಲು" },
+    { "english": "bus", "telugu": "బస్సు", "hindi": "बस", "tamil": "பேருந்து", "kannada": "ಬಸ್ಸು" },
+    { "english": "car", "telugu": "కారు", "hindi": "गाड़ी", "tamil": "மகிழுந்து", "kannada": "ಕಾರು" },
+    { "english": "station", "telugu": "స్టేషన్", "hindi": "स्टेशन", "tamil": "நிலையம்", "kannada": "ನಿಲ್ದಾಣ" },
+    { "english": "airport", "telugu": "విమానాశ్రయం", "hindi": "हवाई अड्डा", "tamil": "விமான நிலையம்", "kannada": "ವಿಮಾನ ನಿಲ್ದಾಣ" },
+    { "english": "ticket", "telugu": "టికెట్", "hindi": "टिकट", "tamil": "டிக்கெட்", "kannada": "ಟಿಕೆಟ್" },
+    { "english": "road", "telugu": "రోడ్డు", "hindi": "सड़क", "tamil": "சாலை", "kannada": "ರಸ್ತೆ" },
+    { "english": "money", "telugu": "డబ్బు", "hindi": "पैसा", "tamil": "பணம்", "kannada": "ಹಣ" },
+    { "english": "price", "telugu": "ధర", "hindi": "दाम", "tamil": "விலை", "kannada": "ಬೆಲೆ" },
+    { "english": "shop", "telugu": "దుకాణం", "hindi": "दुकान", "tamil": "கடை", "kannada": "ಅಂಗಡಿ" },
+    { "english": "market", "telugu": "మార్కెట్", "hindi": "बाजार", "tamil": "சந்தை", "kannada": "ಮಾರುಕಟ್ಟೆ" },
+    { "english": "house", "telugu": "ఇల్లు", "hindi": "घर", "tamil": "வீடு", "kannada": "ಮನೆ" },
+    { "english": "room", "telugu": "గది", "hindi": "कमरा", "tamil": "அறை", "kannada": "ಕೋಣೆ" },
+    { "english": "hotel", "telugu": "హోటల్", "hindi": "होटल", "tamil": "விடுதி", "kannada": "ಹೋಟೆಲ್" },
+    { "english": "school", "telugu": "పాఠశాల", "hindi": "स्कूल", "tamil": "பள்ளி", "kannada": "ಶಾಲೆ" },
+    { "english": "college", "telugu": "కళాశాల", "hindi": "कॉलेज", "tamil": "கல்லூரி", "kannada": "ಕಾಲೇಜು" },
+    { "english": "student", "telugu": "విద్యార్థి", "hindi": "छात्र", "tamil": "மாணவர்", "kannada": "ವಿದ್ಯಾರ್ಥಿ" },
+    { "english": "teacher", "telugu": "ఉపాధ్యాయుడు", "hindi": "अध्यापक", "tamil": "ஆசிரியர்", "kannada": "ಶಿಕ್ಷಕ" },
+    { "english": "book", "telugu": "పుస్తకం", "hindi": "किताब", "tamil": "புத்தகம்", "kannada": "ಪುಸ್ತಕ" },
+    { "english": "pen", "telugu": "కలం", "hindi": "कलम", "tamil": "பேனா", "kannada": "ಲೇಖನಿ" },
+    { "english": "bag", "telugu": "సంచి", "hindi": "थैला", "tamil": "பை", "kannada": "ಚೀಲ" },
+    { "english": "friend", "telugu": "స్నేహితుడు", "hindi": "दोस्त", "tamil": "நண்பர்", "kannada": "ಸ್ನೇಹಿತ" },
+    { "english": "family", "telugu": "కుటుంబం", "hindi": "परिवार", "tamil": "குடும்பம்", "kannada": "ಕುಟುಂಬ" },
+    { "english": "father", "telugu": "తండ్రి", "hindi": "पिता", "tamil": "தந்தை", "kannada": "ತಂದೆ" },
+    { "english": "mother", "telugu": "తల్లి", "hindi": "माता", "tamil": "தாய்", "kannada": "ತಾಯಿ" },
+    { "english": "brother", "telugu": "సోదరుడు", "hindi": "भाई", "tamil": "சகோதரன்", "kannada": "ಸಹೋದರ" },
+    { "english": "sister", "telugu": "సోదరి", "hindi": "बहन", "tamil": "சகோதரி", "kannada": "ಸಹೋದರಿ" },
+    { "english": "child", "telugu": "పిల్లవాడు", "hindi": "बच्चा", "tamil": "குழந்தை", "kannada": "ಮಗು" },
+    { "english": "man", "telugu": "మనిషి", "hindi": "आदमी", "tamil": "ஆண்", "kannada": "ಪುರುಷ" },
+    { "english": "woman", "telugu": "మహిళ", "hindi": "महिला", "tamil": "பெண்", "kannada": "ಮಹಿಳೆ" },
+    { "english": "today", "telugu": "ఈరోజు", "hindi": "आज", "tamil": "இன்று", "kannada": "ಇಂದು" },
+    { "english": "tomorrow", "telugu": "రేపు", "hindi": "कल", "tamil": "நாளை", "kannada": "ನಾಳೆ" },
+    { "english": "yesterday", "telugu": "నిన్న", "hindi": "कल", "tamil": "நேற்று", "kannada": "ನಿನ್ನೆ" },
+    { "english": "day", "telugu": "రోజు", "hindi": "दिन", "tamil": "நாள்", "kannada": "ದಿನ" },
+    { "english": "night", "telugu": "రాత్రి", "hindi": "रात", "tamil": "இரவு", "kannada": "ರಾತ್ರಿ" },
+    { "english": "morning", "telugu": "ఉదయం", "hindi": "सुबह", "tamil": "காலை", "kannada": "ಬೆಳಗ್ಗೆ" },
+    { "english": "evening", "telugu": "సాయంత్రం", "hindi": "शाम", "tamil": "மாலை", "kannada": "ಸಂಜೆ" },
+    { "english": "time", "telugu": "సమయం", "hindi": "समय", "tamil": "நேரம்", "kannada": "ಸಮಯ" },
+    { "english": "now", "telugu": "ఇప్పుడు", "hindi": "अब", "tamil": "இப்போது", "kannada": "ಈಗ" },
+    { "english": "later", "telugu": "తరువాత", "hindi": "बाद में", "tamil": "பிறகு", "kannada": "ನಂತರ" },
+    { "english": "yes", "telugu": "అవును", "hindi": "हाँ", "tamil": "ஆம்", "kannada": "ಹೌದು" },
+    { "english": "no", "telugu": "కాదు", "hindi": "नहीं", "tamil": "இல்லை", "kannada": "ಇಲ್ಲ" },
+    { "english": "please", "telugu": "దయచేసి", "hindi": "कृपया", "tamil": "தயவுசெய்து", "kannada": "ದಯವಿಟ್ಟು" },
+    { "english": "good", "telugu": "మంచి", "hindi": "अच्छा", "tamil": "நல்ல", "kannada": "ಒಳ್ಳೆಯ" },
+    { "english": "bad", "telugu": "చెడు", "hindi": "बुरा", "tamil": "கெட்ட", "kannada": "ಕೆಟ್ಟ" },
+    { "english": "big", "telugu": "పెద్ద", "hindi": "बड़ा", "tamil": "பெரிய", "kannada": "ದೊಡ್ಡ" },
+    { "english": "small", "telugu": "చిన్న", "hindi": "छोटा", "tamil": "சிறிய", "kannada": "ಚಿಕ್ಕ" },
+    { "english": "hot", "telugu": "వేడి", "hindi": "गर्म", "tamil": "சூடான", "kannada": "ಬಿಸಿ" },
+    { "english": "cold", "telugu": "చల్లని", "hindi": "ठंडा", "tamil": "குளிர்ந்த", "kannada": "ತಣ್ಣನೆಯ" },
+    { "english": "new", "telugu": "కొత్త", "hindi": "नया", "tamil": "புதிய", "kannada": "ಹೊಸ" },
+    { "english": "old", "telugu": "పాత", "hindi": "पुराना", "tamil": "பழைய", "kannada": "ಹಳೆಯ" },
+    { "english": "fast", "telugu": "వేగంగా", "hindi": "तेज", "tamil": "வேகமாக", "kannada": "ವೇಗವಾಗಿ" },
+    { "english": "slow", "telugu": "నెమ్మదిగా", "hindi": "धीमा", "tamil": "மெதுவாக", "kannada": "ನಿಧಾನವಾಗಿ" },
+    { "english": "beautiful", "telugu": "అందమైన", "hindi": "सुंदर", "tamil": "அழகான", "kannada": "ಸುಂದರವಾದ" },
+    { "english": "clean", "telugu": "పరిశుభ్రమైన", "hindi": "साफ", "tamil": "சுத்தமான", "kannada": "ಸ್ವಚ್ಛವಾದ" },
+    { "english": "left", "telugu": "ఎడమ", "hindi": "बाएं", "tamil": "இடது", "kannada": "ಎಡ" },
+    { "english": "right", "telugu": "కుడి", "hindi": "दाएं", "tamil": "வலது", "kannada": "ಬಲ" },
+    { "english": "straight", "telugu": "నేరుగా", "hindi": "सीधा", "tamil": "நேராக", "kannada": "ನೇರವಾಗಿ" },
+    { "english": "here", "telugu": "ఇక్కడ", "hindi": "यहाँ", "tamil": "இங்கே", "kannada": "ಇಲ್ಲಿ" },
+    { "english": "there", "telugu": "అక్కడ", "hindi": "वहाँ", "tamil": "அங்கே", "kannada": "ಅಲ್ಲಿ" },
+    { "english": "where", "telugu": "ఎక్కడ", "hindi": "कहाँ", "tamil": "எங்கே", "kannada": "ಎಲ್ಲಿ" },
+    { "english": "what", "telugu": "ఏమిటి", "hindi": "क्या", "tamil": "என்ன", "kannada": "ಏನು" },
+    { "english": "who", "telugu": "ఎవరు", "hindi": "कौन", "tamil": "யார்", "kannada": "ಯಾರು" },
+    { "english": "when", "telugu": "ఎప్పుడు", "hindi": "कब", "tamil": "எப்போது", "kannada": "ಯಾವಾಗ" },
+    { "english": "why", "telugu": "ఎందుకు", "hindi": "क्यों", "tamil": "ஏன்", "kannada": "ಏಕೆ" },
+    { "english": "how", "telugu": "ఎలా", "hindi": "कैसे", "tamil": "எப்படி", "kannada": "ಹೇಗೆ" },
+    { "english": "i", "telugu": "నేను", "hindi": "मैं", "tamil": "நான்", "kannada": "ನಾನು" },
+    { "english": "you", "telugu": "మీరు", "hindi": "आप", "tamil": "நீங்கள்", "kannada": "ನೀವು" },
+    { "english": "he", "telugu": "అతను", "hindi": "वह", "tamil": "அவன்", "kannada": "ಅವನು" },
+    { "english": "she", "telugu": "ఆమె", "hindi": "वह", "tamil": "அவள்", "kannada": "ಅವಳು" },
+    { "english": "we", "telugu": "మేము", "hindi": "हम", "tamil": "நாங்கள்", "kannada": "ನಾವು" },
+    { "english": "they", "telugu": "వారు", "hindi": "वे", "tamil": "அவர்கள்", "kannada": "ಅವರು" },
+    { "english": "this", "telugu": "ఇది", "hindi": "यह", "tamil": "இது", "kannada": "ಇದು" },
+    { "english": "that", "telugu": "అది", "hindi": "वह", "tamil": "அது", "kannada": "ಅದು" },
+    { "english": "my", "telugu": "నా", "hindi": "मेरा", "tamil": "என்", "kannada": "ನನ್ನ" },
+    { "english": "your", "telugu": "మీ", "hindi": "आपका", "tamil": "உங்கள்", "kannada": "ನಿಮ್ಮ" },
+    { "english": "name", "telugu": "పేరు", "hindi": "नाम", "tamil": "பெயர்", "kannada": "ಹೆಸರು" },
+    { "english": "city", "telugu": "నగరం", "hindi": "शहर", "tamil": "நகரம்", "kannada": "ನಗರ" },
+    { "english": "village", "telugu": "గ్రామం", "hindi": "गाँव", "tamil": "கிராமம்", "kannada": "ಹಳ್ಳಿ" },
+    { "english": "country", "telugu": "దేశం", "hindi": "देश", "tamil": "நாடு", "kannada": "ದೇಶ" },
+    { "english": "world", "telugu": "ప్రపంచం", "hindi": "दुनिया", "tamil": "உலகம்", "kannada": "ಜಗತ್ತು" },
+    { "english": "sun", "telugu": "సూర్యుడు", "hindi": "सूरज", "tamil": "சூரியன்", "kannada": "ಸೂರ್ಯ" },
+    { "english": "moon", "telugu": "చంద్రుడు", "hindi": "चाँद", "tamil": "சந்திரன்", "kannada": "ಚಂದ್ರ" },
+    { "english": "rain", "telugu": "వర్షం", "hindi": "बारिश", "tamil": "மழை", "kannada": "ಮಳೆ" },
+    { "english": "tree", "telugu": "చెట్టు", "hindi": "पेड़", "tamil": "மரம்", "kannada": "ಮರ" },
+    { "english": "flower", "telugu": "పువ్వు", "hindi": "फूल", "tamil": "மலர்", "kannada": "ಹೂವು" },
+    { "english": "come", "telugu": "రండి", "hindi": "आइए", "tamil": "வாருங்கள்", "kannada": "ಬನ್ನಿ" },
+    { "english": "go", "telugu": "వెళ్ళండి", "hindi": "जाइए", "tamil": "போங்கள்", "kannada": "ಹೋಗಿ" },
+    { "english": "eat", "telugu": "తినండి", "hindi": "खाइए", "tamil": "சாப்பிடுங்கள்", "kannada": "ತಿನ್ನಿ" },
+    { "english": "drink", "telugu": "త్రాగండి", "hindi": "पीजिए", "tamil": "குடியுங்கள்", "kannada": "ಕುಡಿಯಿರಿ" },
+    { "english": "sleep", "telugu": "నిద్రపోండి", "hindi": "सोइए", "tamil": "தூங்குங்கள்", "kannada": "ಮಲಗಿ" },
+    { "english": "speak", "telugu": "మాట్లాడండి", "hindi": "बोलिए", "tamil": "பேசுங்கள்", "kannada": "ಮಾತನಾಡಿ" },
+    { "english": "read", "telugu": "చదవండి", "hindi": "पढ़िए", "tamil": "படியுங்கள்", "kannada": "ಓದಿ" },
+    { "english": "write", "telugu": "రాయండి", "hindi": "लिखिए", "tamil": "எழுதுங்கள்", "kannada": "ಬರೆಯಿರಿ" },
+    { "english": "listen", "telugu": "వినండి", "hindi": "सुनिए", "tamil": "கேளுங்கள்", "kannada": "ಕೇಳಿ" },
+    { "english": "see", "telugu": "చూడండి", "hindi": "देखिए", "tamil": "பாருங்கள்", "kannada": "ನೋಡಿ" },
+    { "english": "give", "telugu": "ఇవ్వండి", "hindi": "दीजिए", "tamil": "கொடுங்கள்", "kannada": "ಕೊಡಿ" },
+    { "english": "take", "telugu": "తీసుకోండి", "hindi": "लीजिए", "tamil": "எடுங்கள்", "kannada": "ತೆಗೆದುಕೊಳ್ಳಿ" },
+    { "english": "stop", "telugu": "ఆగండి", "hindi": "रुकिए", "tamil": "நில்லுங்கள்", "kannada": "ನಿಲ್ಲಿಸಿ" },
+    { "english": "start", "telugu": "ప్రారంభించండి", "hindi": "शुरू करें", "tamil": "தொடங்குங்கள்", "kannada": "ಪ್ರಾರಂಭಿಸಿ" },
+    { "english": "open", "telugu": "తెరవండి", "hindi": "खोलिए", "tamil": "திறங்கள்", "kannada": "ತೆರೆಯಿರಿ" },
+    { "english": "close", "telugu": "మూయండి", "hindi": "बंद कीजिए", "tamil": "மூடுங்கள்", "kannada": "ಮುಚ್ಚಿ" },
+    { "english": "one", "telugu": "ఒకటి", "hindi": "एक", "tamil": "ஒன்று", "kannada": "ಒಂದು" },
+    { "english": "two", "telugu": "రెండు", "hindi": "दो", "tamil": "இரண்டு", "kannada": "ಎರಡು" },
+    { "english": "three", "telugu": "మూడు", "hindi": "तीन", "tamil": "மூன்று", "kannada": "ಮೂರು" },
+    { "english": "four", "telugu": "నాలుగు", "hindi": "चार", "tamil": "நான்கு", "kannada": "ನಾಲ್ಕು" },
+    { "english": "five", "telugu": "ఐదు", "hindi": "पाँच", "tamil": "ஐந்து", "kannada": "ಐದು" },
+    { "english": "six", "telugu": "ఆరు", "hindi": "छह", "tamil": "ஆறு", "kannada": "ಆರು" },
+    { "english": "seven", "telugu": "ఏడు", "hindi": "सात", "tamil": "ஏழு", "kannada": "ಏಳು" },
+    { "english": "eight", "telugu": "ఎనిమిది", "hindi": "आठ", "tamil": "எட்டு", "kannada": "ಎಂಟು" },
+    { "english": "nine", "telugu": "తొమ్మిది", "hindi": "नौ", "tamil": "ஒன்பது", "kannada": "ಒಂಬತ್ತು" },
+    { "english": "ten", "telugu": "పది", "hindi": "दस", "tamil": "பத்து", "kannada": "ಹತ್ತು" },
+    { "english": "hundred", "telugu": "వంద", "hindi": "सौ", "tamil": "நூறு", "kannada": "ನೂರು" },
+    { "english": "thousand", "telugu": "వెయ్యి", "hindi": "हजार", "tamil": "ஆயிரம்", "kannada": "ಸಾವಿರ" }
+  ]
+}
